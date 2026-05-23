@@ -1,0 +1,101 @@
+{
+  "name": "@numen-labs/mo7ami-legal-math",
+  "version": "1.0.0",
+  "description": "Citation-backed math engines + canonical Legal Rates Registry for Moroccan law. Severance (Code du Travail 65-99), salary tax (IR Maroc 2026), and notary fees (CGI Art. 133 + ANCFCC barème). Companion to the Mo7ami platform (https://mo7ami.ai).",
+  "license": "MIT",
+  "author": "Numen Labs LLC <hello@mo7ami.ai>",
+  "homepage": "https://mo7ami.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/numen-labs/mo7ami-legal-math.git"
+  },
+  "bugs": {
+    "url": "https://github.com/numen-labs/mo7ami-legal-math/issues"
+  },
+  "keywords": [
+    "morocco",
+    "moroccan-law",
+    "legal-tech",
+    "legal-calculator",
+    "severance",
+    "indemnite-licenciement",
+    "code-du-travail",
+    "code-general-des-impots",
+    "tax-calculator",
+    "ir-maroc",
+    "notary",
+    "droits-enregistrement",
+    "ancfcc",
+    "open-data",
+    "citation-first",
+    "mcp",
+    "mena-legal",
+    "typescript"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./legal-anchors": {
+      "types": "./dist/legal-anchors/index.d.ts",
+      "import": "./dist/legal-anchors/index.js",
+      "require": "./dist/legal-anchors/index.cjs"
+    },
+    "./severance": {
+      "types": "./dist/severance/index.d.ts",
+      "import": "./dist/severance/index.js",
+      "require": "./dist/severance/index.cjs"
+    },
+    "./notary": {
+      "types": "./dist/notary/index.d.ts",
+      "import": "./dist/notary/index.js",
+      "require": "./dist/notary/index.cjs"
+    },
+    "./tax": {
+      "types": "./dist/tax/index.d.ts",
+      "import": "./dist/tax/index.js",
+      "require": "./dist/tax/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint \"src/**/*.ts\"",
+    "types": "tsc --noEmit",
+    "clean": "rm -rf dist coverage",
+    "prepublishOnly": "npm run clean && npm run types && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.30",
+    "@typescript-eslint/eslint-plugin": "^7.4.0",
+    "@typescript-eslint/parser": "^7.4.0",
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "tsup": "^8.0.2",
+    "typescript": "^5.4.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,27 @@
+# Source — ship only the compiled dist/
+src/
+
+# Tests
+**/__tests__/**
+**/*.test.ts
+
+# Configs (consumers don't need them)
+tsconfig.json
+tsconfig.test.json
+tsup.config.ts
+jest.config.cjs
+.eslintrc.cjs
+.editorconfig
+
+# CI
+.github/
+
+# Repo housekeeping
+.gitignore
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+
+# Dev artifacts
+coverage/
+*.tsbuildinfo
+.DS_Store
