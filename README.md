@@ -6,6 +6,22 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/@numen-labs/mo7ami-legal-math.svg)](https://www.npmjs.com/package/@numen-labs/mo7ami-legal-math)
 [![TypeScript](https://img.shields.io/badge/types-TypeScript-blue.svg)](https://www.typescriptlang.org/)
+[![Independently audited 2026-05-24](https://img.shields.io/badge/audit-2026--05--24%20%E2%9C%93-brightgreen.svg)](https://github.com/yassine-23/mo7ami/blob/main/whitepaper/empirical/tax-audit-2026-05-24.md)
+[![Drift detector: monthly cron](https://img.shields.io/badge/drift--detector-monthly%20cron-blue.svg)](https://github.com/yassine-23/mo7ami/blob/main/scripts/verify-legal-sources.ts)
+
+> **External verification (2026-05-24)** — The tax engine reverse-mode
+> solution (gross 8,873 MAD/mo → net 7,999.92 MAD/mo, no dependents)
+> was independently audited by a third party who hand-reproduced the
+> post-LF-2025/2026 bracket walk from primary CGI sources. An extension
+> harness verified 10 additional branches (family-reduction × 4
+> dependents, 13th-month bonus, CIMR, baseline, plus 3 BLOCK red-zones)
+> against the production MCP. All 11 distinct correctness facts matched
+> to ≤ 0.05 MAD. Verbatim audit:
+> [`whitepaper/empirical/tax-audit-2026-05-24.md`](https://github.com/yassine-23/mo7ami/blob/main/whitepaper/empirical/tax-audit-2026-05-24.md).
+> A monthly GitHub-Actions cron
+> ([`verify-legal-sources.ts`](https://github.com/yassine-23/mo7ami/blob/main/scripts/verify-legal-sources.ts))
+> SHA-256-fingerprints every `LegalAnchor.sourceUrl` to detect silent
+> URL rot and content drift.
 
 ---
 
